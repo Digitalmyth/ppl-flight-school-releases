@@ -51,6 +51,10 @@ xattr -cr "/Applications/PPL Flight School.app"
 1. On your phone, open the download page and tap the `.apk` file.
 2. If Android asks whether to allow installs from your browser, tap **Settings → Allow**, go back, and tap **Install**.
 3. If Play Protect warns you about an unknown app, tap **More details → Install anyway**.
+4. Open **PPL Flight School** from your app drawer.
+
+**"App not installed" or "package conflicts with an existing package"?** You still have an early test version that was signed differently. Uninstall PPL Flight School once (long-press the icon → **Uninstall**), then install the new `.apk`. After that, updates install over each other normally.
+Uninstalling deletes notebooks stored on the phone, so redraw or export anything important first.
 
 ## 📱 iPhone
 
